@@ -6,11 +6,11 @@ A cozy pixel-art game set in a little fairycore village. Name your angel, wander
 
 ## How to play
 
-1. Click the green **Code** button on this page, then **Download ZIP**.
-2. Unzip it and open `index.html` in your browser.
-3. Name your angel and step inside.
+**[Play Angel House in your browser](https://kritiwadhawan.github.io/angel-house/)**
 
-There's nothing to install.
+Name your angel and step inside. There's nothing to install.
+
+To keep your own copy instead, click the green **Code** button on this page, choose **Download ZIP**, unzip it, and open `index.html`.
 
 | To do this | Computer | Touch screen |
 |---|---|---|
