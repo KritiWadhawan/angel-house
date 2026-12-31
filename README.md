@@ -1,4 +1,4 @@
-# Angel House 🪽
+# Angel House ✨
 
 A cozy pixel-art game set in a little fairycore village. Name your angel, wander around, play mini-games, collect stardust, and dress up.
 
